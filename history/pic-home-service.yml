@@ -1,7 +1,7 @@
 url: https://ph.$DOMAIN_CN/index.php?mod=banner&op=appajax&do=getleftnum
 status: up
 code: 200
-responseTime: 3342
-lastUpdated: 2026-12-07T04:06:29.990Z
+responseTime: 3166
+lastUpdated: 2026-12-08T08:04:11.276Z
 startTime: 2026-07-03T01:45:55.821Z
 generator: Upptime <https://github.com/upptime/upptime>
