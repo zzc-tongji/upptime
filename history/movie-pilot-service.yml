@@ -1,7 +1,7 @@
 url: https://mp.$DOMAIN_CN/api/v1/login/wallpapers
 status: up
 code: 200
-responseTime: 2501
-lastUpdated: 2026-12-25T02:56:25.067Z
+responseTime: 1818
+lastUpdated: 2026-12-26T02:49:39.738Z
 startTime: 2025-02-16T13:06:55.974Z
 generator: Upptime <https://github.com/upptime/upptime>
